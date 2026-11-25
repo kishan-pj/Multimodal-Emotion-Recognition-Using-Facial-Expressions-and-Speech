@@ -1,0 +1,8 @@
+,anger,disgust,fear,joy,neutral,sadness,surprise
+anger,37,0,0,8,105,0,3
+disgust,2,0,0,1,17,0,2
+fear,5,0,0,1,33,0,1
+joy,23,0,0,4,136,0,0
+neutral,19,0,0,5,439,0,6
+sadness,12,0,0,1,97,0,1
+surprise,23,0,0,10,114,0,3
