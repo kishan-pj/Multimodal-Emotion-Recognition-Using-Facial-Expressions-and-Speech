@@ -1,0 +1,11 @@
+Split,Video_ID,Frames_Checked,Faces_Detected,Errors
+dev,dia0_utt0,3,9,0
+dev,dia0_utt1,3,7,0
+dev,dia1_utt0,3,3,0
+dev,dia1_utt1,3,21,0
+dev,dia1_utt2,3,23,0
+dev,dia1_utt3,3,27,0
+dev,dia1_utt4,3,8,0
+dev,dia1_utt5,3,12,0
+dev,dia1_utt6,3,14,0
+dev,dia1_utt7,3,16,0
