@@ -87,7 +87,7 @@ Evaluation CSV files are stored in `reports/model_evaluation/` where included in
 
    Additional visual and demonstration scripts use packages including OpenCV, RetinaFace, PyTorch, DeepFace, and Streamlit. Their dependency versions and reproducible installation instructions will be finalised with those components.
 
-4. Download MELD from the official MELD GitHub repository and place the annotation CSV files and video splits under data/raw/MELD/, following the directory structure required by the preprocessing scripts.
+4. Download MELD from the [official MELD GitHub repository](https://github.com/declare-lab/MELD) and place the annotation CSV files and video splits under `data/raw/MELD/`, following the directory structure required by the preprocessing scripts.
 
 5. Run preprocessing and model scripts from the repository root **after checking each script's input paths and configuration**. Data, generated features, and model weights are not provided in this repository.
 
@@ -99,11 +99,7 @@ Evaluation CSV files are stored in `reports/model_evaluation/` where included in
 - The current demonstrations display facial and speech predictions separately. They do not establish that combining modalities improves accuracy.
 - Predictions are model estimates of dataset emotion categories, **not verified statements about a person's internal feelings**.
 
-## Dataset attribution
 
-Poria, S., Hazarika, D., Majumder, N., Naik, G., Cambria, E., & Mihalcea, R. (2019). **MELD: A Multimodal Multi-Party Dataset for Emotion Recognition in Conversations.** *Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics*, 527–536. https://aclanthology.org/P19-1050/
-
-MELD media and annotations are obtained separately and are not redistributed in this repository. Follow the dataset provider's terms of use.
 
 ## Project status
 
